@@ -81,12 +81,14 @@
 
   <p class="eyebrow">Eaglebolt &middot; Windows y Android</p>
   <h1>Política de privacidad</h1>
-  <p class="eyebrow">Última actualización: 27 de septiembre de 2026</p>
+  <p class="eyebrow">Última actualización: 19 de diciembre de 2026</p>
 
   <div class="box">
     <p><strong>Resumen:</strong> Eaglebolt no pide ninguna cuenta ni datos
-    personales, no tiene anuncios, no usa herramientas de estadísticas ni de
-    seguimiento, y no envía a nadie información sobre ti ni sobre cómo juegas.</p>
+    personales, no tiene anuncios y no usa herramientas de estadísticas ni de
+    seguimiento. Solo si tú quieres entrar en la <a href="#mundial">clasificación
+    mundial</a> envía el nombre de piloto y el país que elijas y los puntos de tus
+    partidas.</p>
   </div>
 
   <p>Esta política explica qué datos trata el juego <em>Eaglebolt</em>, publicado por <strong>jmagesp</strong>, en Windows
@@ -123,23 +125,55 @@
   Google datos técnicos de diagnóstico sobre su propio funcionamiento, según la
   política de Google. El desarrollador no recibe esos datos.</p>
 
+  <h2 id="mundial">Clasificación mundial (voluntaria)</h2>
+  <p>El juego tiene una clasificación mundial a la que solo se entra si tú quieres,
+  desde «Mundial» en el menú. <strong>Si no te das de alta, el juego no envía
+  nada.</strong> Si te das de alta, envía a un servidor del desarrollador (un Worker de
+  Cloudflare con su base de datos):</p>
+  <ul>
+    <li>el <strong>nombre de piloto</strong> que elijas (mejor un apodo que tu nombre
+    real) y el <strong>país</strong> que elijas (el juego solo te propone el de tu
+    sistema);</li>
+    <li>un <strong>número al azar</strong> que el juego crea en tu dispositivo para
+    reconocer tus envíos; no está ligado a tu identidad ni a tu dispositivo;</li>
+    <li>al acabar cada partida de un jugador, sus <strong>puntos</strong>, la
+    <strong>fase</strong> a la que llegaste, el <strong>avión</strong>, la
+    <strong>fecha</strong> y la versión del juego. Las misiones y las partidas a dos no
+    se envían; sin conexión, se envían más tarde.</li>
+  </ul>
+  <p>En el juego y en la <a href="https://jmagesp.github.io/eaglebolt/clasificacion/#l=es">clasificación
+  de la web</a> se publican el nombre, el país y tu mejor partida de cada dificultad,
+  con su fase, su avión y su fecha. Nada más: ni cuentas, ni correos, ni ubicación.</p>
+  <p>Para frenar abusos, el servidor guarda una huella cifrada de la dirección IP de
+  cada envío (no la dirección): la de los envíos durante dos horas, y la de quien
+  avisa de un nombre inapropiado durante un mes. Si varias personas avisan de un
+  nombre, deja de mostrarse. Cloudflare trata esas conexiones según su
+  <a href="https://www.cloudflare.com/privacypolicy/">política de privacidad</a>.</p>
+  <p>Tus datos se guardan hasta que te borres. Para borrarlo todo, en el juego:
+  <strong>«Mundial» → «Borrarme»</strong>; se borra al momento del servidor. También
+  puedes pedirlo por correo.</p>
+
   <h2>Conexión a internet</h2>
-  <p>El juego solo se conecta a internet a través de la tienda del dispositivo, para
-  consultar los precios y hacer las compras de monedas. Se puede jugar entero sin
-  conexión.</p>
+  <p>El juego se conecta a internet a través de la tienda del dispositivo, para
+  consultar los precios y hacer las compras de monedas, y, solo si te das de alta, con
+  el servidor de la clasificación mundial. Se puede jugar entero sin conexión.</p>
 
   <h2>Publicidad y servicios de terceros</h2>
   <p>El juego <strong>no contiene publicidad</strong> ni herramientas de analítica,
-  redes sociales o seguimiento. El único servicio de terceros es la tienda del
-  sistema para las compras (Microsoft Store o Google Play).</p>
+  redes sociales o seguimiento. Los únicos servicios de terceros son la tienda del
+  sistema para las compras (Microsoft Store o Google Play) y, si te das de alta en la
+  clasificación mundial, Cloudflare, que aloja su servidor.</p>
 
   <h2>Permisos</h2>
-  <p>En Android el juego solo lleva los permisos que añade la biblioteca de pagos de
-  Google Play (acceso a internet y a Google Play Billing). No pide ningún permiso al
-  jugador: ni ubicación, ni contactos, ni cámara, ni micrófono, ni archivos.</p>
+  <p>En Android el juego lleva el acceso a internet (para las compras, la
+  clasificación mundial y el juego a dos por la wifi), el de ver el estado de la wifi
+  y el de buscar al otro jugador en la misma wifi, además del de Google Play Billing.
+  No pide ningún permiso al jugador: ni ubicación, ni contactos, ni cámara, ni
+  micrófono, ni archivos.</p>
 
   <h2>Menores de edad</h2>
-  <p>El juego no recoge datos personales de nadie, tampoco de menores. Las compras
+  <p>El juego no pide datos personales a nadie, tampoco a menores; la clasificación
+  mundial es voluntaria y solo publica el apodo y el país que se elijan. Las compras
   dentro del juego se pueden limitar o bloquear con el control parental de Windows
   (cuenta familiar de Microsoft) y de Google Play.</p>
 
@@ -159,8 +193,9 @@
 
     <p><strong>Summary:</strong> Eaglebolt,
     published by jmagesp for Windows (Microsoft Store) and Android (Google Play), does
-    not ask for an account or any personal data, has no ads, uses no analytics or
-    tracking tools, and sends no information about you or how you play to anyone.</p>
+    not ask for an account or any personal data, has no ads and uses no analytics or
+    tracking tools. Only if you choose to join the world ranking does it send the
+    pilot name and country you choose and the scores of your games.</p>
 
     <p><strong>Data stored on your device:</strong> The game saves your progress on your
     own device: high score, in-game coins and kills, planes and liveries bought with
@@ -182,19 +217,43 @@
     billing library may send Google technical diagnostic data about its own operation,
     under Google's policy; the developer does not receive that data.</p>
 
-    <p><strong>Internet:</strong> The game only connects to the internet through the
-    device's store, to check prices and make coin purchases. The whole game can be
-    played offline.</p>
+    <p id="world"><strong>World ranking (optional):</strong> The game has a world
+    ranking that you only join if you want to, from “World” in the menu. If you don't
+    join, the game sends nothing. If you join, it sends to a server run by the
+    developer (a Cloudflare Worker with its database) the pilot name you choose (a
+    nickname is better than your real name), the country you choose (the game only
+    suggests your system's), a random number the game creates on your device to
+    recognize your submissions (not tied to your identity or device) and, when you
+    finish each single-player game, its score, the stage you reached, the plane, the
+    date and the game version. Missions and two-player games are not sent; without a
+    connection, they are sent later. The game and the
+    <a href="https://jmagesp.github.io/eaglebolt/clasificacion/#l=en">web leaderboard</a>
+    show the name, the country and your best game on each difficulty, with its stage,
+    plane and date. Nothing else: no accounts, no emails, no location. To stop abuse,
+    the server keeps a hashed fingerprint of the IP address of each submission (not the
+    address itself): for two hours for submissions, and for a month for people who
+    report an inappropriate name; if several people report a name, it stops being
+    shown. Cloudflare handles those connections under its
+    <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>. Your data
+    is kept until you remove yourself: in the game, “World” → “Remove me” deletes it
+    from the server right away. You can also ask for it by email.</p>
+
+    <p><strong>Internet:</strong> The game connects to the internet through the
+    device's store, to check prices and make coin purchases, and, only if you join, to
+    the world ranking server. The whole game can be played offline.</p>
 
     <p><strong>Advertising and third parties:</strong> No ads, analytics, social plugins
-    or tracking. The only third-party service is the system store used for purchases.</p>
+    or tracking. The only third-party services are the system store used for purchases
+    and, if you join the world ranking, Cloudflare, which hosts its server.</p>
 
-    <p><strong>Permissions:</strong> On Android the game only carries the permissions
-    added by the Google Play billing library (internet access and Google Play Billing).
+    <p><strong>Permissions:</strong> On Android the game carries internet access (for
+    purchases, the world ranking and two-player games over Wi-Fi), access to the Wi-Fi
+    state and to finding the other player on the same Wi-Fi, plus Google Play Billing.
     It asks the player for no permission at all.</p>
 
-    <p><strong>Children:</strong> The game does not collect personal data from anyone,
-    including children. In-game purchases can be limited or blocked with Windows
+    <p><strong>Children:</strong> The game does not ask anyone for personal data,
+    including children; the world ranking is optional and only shows the nickname and
+    country chosen. In-game purchases can be limited or blocked with Windows
     parental controls (Microsoft family account) and Google Play parental controls.</p>
 
     <p><strong>Changes:</strong> If the way the game handles data changes, this page will
@@ -207,8 +266,8 @@
   <footer>
     Eaglebolt &mdash; Política de privacidad &middot; Privacy policy
     <nav>
-      <a href="https://jmagesp.github.io/clasificacion/#l=es&amp;j=eb">Clasificación mundial</a> &middot;
-      <a href="https://jmagesp.github.io/clasificacion/#l=en&amp;j=eb">World leaderboard</a> &middot;
+      <a href="https://jmagesp.github.io/eaglebolt/clasificacion/#l=es">Clasificación mundial</a> &middot;
+      <a href="https://jmagesp.github.io/eaglebolt/clasificacion/#l=en">World leaderboard</a> &middot;
       <a href="https://jmagesp.github.io/eaglebolt/manual/">Manual del jugador</a> &middot;
       <a href="https://jmagesp.github.io/eaglebolt/manual/#en">Player’s manual</a>
     </nav>
